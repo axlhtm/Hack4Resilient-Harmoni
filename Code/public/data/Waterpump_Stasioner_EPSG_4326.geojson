@@ -1,0 +1,129 @@
+{
+  "type": "FeatureCollection",
+  "name": "Waterpump_Stasioner_EPSG_4326",
+  "crs": {
+    "type": "name",
+    "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Pompa": "Cibubur",
+        "Alamat": "Jl. Krendang Barat no. 269, Tambora, Jakarta Barat",
+        "Latitude": -6.148375,
+        "Longitude": 106.801175,
+        "Capacity": 1.0
+      },
+      "geometry": { "type": "Point", "coordinates": [106.801175, -6.148375] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Pompa": "Daan Mogot KM 13",
+        "Alamat": "Jl Daan Mogot KM 13",
+        "Latitude": -6.154851,
+        "Longitude": 106.741036,
+        "Capacity": 0.5
+      },
+      "geometry": { "type": "Point", "coordinates": [106.741036, -6.154851] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Pompa": "Departemen Agama",
+        "Alamat": "Jl. Daan Mogot Km.10 Kel. Kedaung Kaliangke",
+        "Latitude": -6.157799028,
+        "Longitude": 106.759594018,
+        "Capacity": 1.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.759594018, -6.157799028]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Pompa": "Dharma Wanita 1",
+        "Alamat": "Jl. Dharma wainta Jakarta Barat",
+        "Latitude": -6.155128,
+        "Longitude": 106.729416,
+        "Capacity": 1.8
+      },
+      "geometry": { "type": "Point", "coordinates": [106.729416, -6.155128] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Pompa": "Dharma Wanita 2",
+        "Alamat": "Jl. Dharma Wanita IV",
+        "Latitude": -6.155268,
+        "Longitude": 106.734237,
+        "Capacity": 0.5
+      },
+      "geometry": { "type": "Point", "coordinates": [106.734237, -6.155268] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Pompa": "Duta Mas",
+        "Alamat": "Jl. Pangeran Tubagus Angke, RT.14/RW.11, Jelambar Baru, Grogol petamburan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 14450",
+        "Latitude": -6.143869,
+        "Longitude": 106.780881,
+        "Capacity": 1.0
+      },
+      "geometry": { "type": "Point", "coordinates": [106.780881, -6.143869] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Pompa": "Fly Over Tomang",
+        "Alamat": "Jl. Tomang Raya (di bawah Jembt. Tomang) Kel. Tomang",
+        "Latitude": -6.173988003,
+        "Longitude": 106.80506399799999,
+        "Capacity": 6.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.805063998, -6.173988003]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Pompa": "Gang Macan",
+        "Alamat": "Jl. Macan RT. 01 RW. 05 Kel.  Duri Kepa Kec. Kebon Jeruk",
+        "Latitude": -6.164151002,
+        "Longitude": 106.772733992,
+        "Capacity": 2.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.772733992, -6.164151002]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Pompa": "Gate Poglar",
+        "Alamat": "Jl. Peternakan Raya 37-35, RT.4/RW.4, Kapuk, Kecamatan Cengkareng, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11710",
+        "Latitude": -6.150086,
+        "Longitude": 106.77135,
+        "Capacity": 6.0
+      },
+      "geometry": { "type": "Point", "coordinates": [106.77135, -6.150086] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Pompa": "Green Garden",
+        "Alamat": "Jl.Raya Daan Mogot, Kel.Kedaung Kali Angke, Kec.Cengkareng",
+        "Latitude": -6.15856,
+        "Longitude": 106.7605,
+        "Capacity": 18.0
+      },
+      "geometry": { "type": "Point", "coordinates": [106.7605, -6.15856] }
+    }
+  ]
+}

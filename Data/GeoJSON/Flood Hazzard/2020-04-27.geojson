@@ -1,0 +1,23 @@
+{
+"type": "FeatureCollection",
+"name": "2020-04-27",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "Latitude": -6.189073, "Longitude": 106.756859, "Date": "2020-04-27", "Water Depth": 20, "Kota": "Jakarta Barat", "Kecamatan": "Kembangan", "Kelurahan": "Kembangan Selatan" }, "geometry": { "type": "Point", "coordinates": [ 106.756859, -6.189073 ] } },
+{ "type": "Feature", "properties": { "Latitude": -6.18378, "Longitude": 106.755726, "Date": "2020-04-27", "Water Depth": 15, "Kota": "Jakarta Barat", "Kecamatan": "Kembangan", "Kelurahan": "Kembangan Selatan" }, "geometry": { "type": "Point", "coordinates": [ 106.755726, -6.18378 ] } },
+{ "type": "Feature", "properties": { "Latitude": -6.270459, "Longitude": 106.761548, "Date": "2020-04-27", "Water Depth": 20, "Kota": "Jakarta Selatan", "Kecamatan": "Pesanggrahan", "Kelurahan": "Bintaro" }, "geometry": { "type": "Point", "coordinates": [ 106.761548, -6.270459 ] } },
+{ "type": "Feature", "properties": { "Latitude": -6.267921, "Longitude": 106.797206, "Date": "2020-04-27", "Water Depth": 30, "Kota": "Jakarta Selatan", "Kecamatan": "Cilandak", "Kelurahan": "Gandaria Selatan" }, "geometry": { "type": "Point", "coordinates": [ 106.797206, -6.267921 ] } },
+{ "type": "Feature", "properties": { "Latitude": -6.288387, "Longitude": 106.778365, "Date": "2020-04-27", "Water Depth": 30, "Kota": "Jakarta Selatan", "Kecamatan": "Kebayoran Lama", "Kelurahan": "Pondok Pinang" }, "geometry": { "type": "Point", "coordinates": [ 106.778365, -6.288387 ] } },
+{ "type": "Feature", "properties": { "Latitude": -6.297941, "Longitude": 106.80506, "Date": "2020-04-27", "Water Depth": 50, "Kota": "Jakarta Selatan", "Kecamatan": "Cilandak", "Kelurahan": "Cilandak Barat" }, "geometry": { "type": "Point", "coordinates": [ 106.80506, -6.297941 ] } },
+{ "type": "Feature", "properties": { "Latitude": -6.267205, "Longitude": 106.765618, "Date": "2020-04-27", "Water Depth": 50, "Kota": "Jakarta Selatan", "Kecamatan": "Pesanggrahan", "Kelurahan": "Bintaro" }, "geometry": { "type": "Point", "coordinates": [ 106.765618, -6.267205 ] } },
+{ "type": "Feature", "properties": { "Latitude": -6.265184, "Longitude": 106.762249, "Date": "2020-04-27", "Water Depth": 35, "Kota": "Jakarta Selatan", "Kecamatan": "Pesanggrahan", "Kelurahan": "Bintaro" }, "geometry": { "type": "Point", "coordinates": [ 106.762249, -6.265184 ] } },
+{ "type": "Feature", "properties": { "Latitude": -6.257768, "Longitude": 106.768811, "Date": "2020-04-27", "Water Depth": 30, "Kota": "Jakarta Selatan", "Kecamatan": "Pesanggrahan", "Kelurahan": "Bintaro" }, "geometry": { "type": "Point", "coordinates": [ 106.768811, -6.257768 ] } },
+{ "type": "Feature", "properties": { "Latitude": -6.272715, "Longitude": 106.76809, "Date": "2020-04-27", "Water Depth": 50, "Kota": "Jakarta Selatan", "Kecamatan": "Pesanggrahan", "Kelurahan": "Bintaro" }, "geometry": { "type": "Point", "coordinates": [ 106.76809, -6.272715 ] } },
+{ "type": "Feature", "properties": { "Latitude": -6.284461, "Longitude": 106.796013, "Date": "2020-04-27", "Water Depth": 35, "Kota": "Jakarta Selatan", "Kecamatan": "Cilandak", "Kelurahan": "Cilandak Barat" }, "geometry": { "type": "Point", "coordinates": [ 106.796013, -6.284461 ] } },
+{ "type": "Feature", "properties": { "Latitude": -6.279399, "Longitude": 106.803204, "Date": "2020-04-27", "Water Depth": 15, "Kota": "Jakarta Selatan", "Kecamatan": "Cilandak", "Kelurahan": "Cipete Selatan" }, "geometry": { "type": "Point", "coordinates": [ 106.803204, -6.279399 ] } },
+{ "type": "Feature", "properties": { "Latitude": -6.294608, "Longitude": 106.795168, "Date": "2020-04-27", "Water Depth": 40, "Kota": "Jakarta Selatan", "Kecamatan": "Cilandak", "Kelurahan": "Cilandak Barat" }, "geometry": { "type": "Point", "coordinates": [ 106.795168, -6.294608 ] } },
+{ "type": "Feature", "properties": { "Latitude": -6.237377, "Longitude": 106.760326, "Date": "2020-04-27", "Water Depth": 20, "Kota": "Jakarta Selatan", "Kecamatan": "Pesanggrahan", "Kelurahan": "Petukangan Utara" }, "geometry": { "type": "Point", "coordinates": [ 106.760326, -6.237377 ] } },
+{ "type": "Feature", "properties": { "Latitude": -6.274346, "Longitude": 106.75616, "Date": "2020-04-27", "Water Depth": 30, "Kota": "Jakarta Selatan", "Kecamatan": "Pesanggrahan", "Kelurahan": "Bintaro" }, "geometry": { "type": "Point", "coordinates": [ 106.75616, -6.274346 ] } },
+{ "type": "Feature", "properties": { "Latitude": -6.255336, "Longitude": 106.824845, "Date": "2020-04-27", "Water Depth": 20, "Kota": "Jakarta Selatan", "Kecamatan": "Mampang Prapatan", "Kelurahan": "Bangka" }, "geometry": { "type": "Point", "coordinates": [ 106.824845, -6.255336 ] } }
+]
+}
